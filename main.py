@@ -2,7 +2,7 @@
 
 from pathlib import Path
 
-TEXT = "Mayo the outside of two ½-inch sourdough slices, press 1 tbsp grated parmesan into each for a crisp crust, top one with 2 oz grated sharp cheddar-Gruyère, close, and cook over low heat 4 min a side."
+TEXT = "Mayo outside two ½-inch sourdough slices, press 1 tbsp grated Parmesan into each, fill with 50g grated sharp cheddar and 25g Gruyère, cook covered on low 3 min, flip 2 min uncovered, rest 1 min."
 OUTPUT = Path("/output/entry.txt")
 ENCODING = "utf-8"
 
