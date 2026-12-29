@@ -14,16 +14,12 @@
 - `low heat 4 min a side` 缺少盖盖、开盖、翻面和静置的明确时序；新手仍要猜什么时候翻面、何时出锅。
 - 真正的记忆点——蛋黄酱外层压帕玛森——是好的，但被埋在长句里；新版把它提前，并保留为每片 1 tbsp。
 
-## 候选 v2
+## 候选 v3（读取前 100 名公开条目后定稿）
 
-> Mayo outside two ½-inch sourdough slices, press 1 tbsp grated Parmesan into each, fill with 50g grated sharp cheddar and 25g Gruyère, cook covered on low 3 min, flip 2 min uncovered, rest 1 min.
+> Mayo outside two 12mm sourdough slices, press 1 tbsp grated Parmesan into each, fill with 50g grated sharp cheddar and 25g Gruyère, cook lidded 150°C 3 min, flip 2 min uncovered, rest 1 min on rack.
 
-具体改动：
+v2 先把奶酪比例和盖盖、翻面、静置时序补清；在读取前 100 名公开条目后，v3 再把两个最常见的高信息量细节补上：用 `12mm` 锚定厚度，用 `150°C` 锚定火力，并把静置改为 `on rack` 以免蒸汽回软。数据依据与完整蒸馏见 [RESEARCH.md](RESEARCH.md)。
 
-- 奶酪改为明确可称量的 2:1 切达:格吕耶尔（50g + 25g），并明确是夹入而非放在单片上。
-- 把模糊的 `4 min a side` 换成可执行的 `covered 3 min → flip → uncovered 2 min → rest 1 min`，分别对应融化、上色和定型的阶段。
-- 保留帕玛森脆壳作为记忆点，面包、外层脂肪、奶酪、火候和技巧全部落在一个句子里。
+校验：`py_compile` 退出码 0；运行 `main.py` 退出码 0；`TEXT` 为 198 个字符、200 个 UTF-8 字节、0 个换行、1 个句号；`/output/entry.txt` 实写与 `TEXT` 一致。
 
-校验：`py_compile` 退出码 0；运行 `main.py` 退出码 0；`TEXT` 为 194 个字符、196 个 UTF-8 字节、0 个换行、1 个句号；`/output/entry.txt` 实写与 `TEXT` 一致。
-
-注意：这是按公开评分标准和前十公开条目特征做的改进，赛后没有再次送判，实际涨分尚未验证。
+注意：这是按公开评分标准和前 100 名公开条目特征做的改进，赛后没有再次送判，实际涨分尚未验证。
